@@ -1,0 +1,25 @@
+# Data and Models
+data/raw/
+data/processed/
+*.pkl
+*.joblib
+*.npy
+*.models/
+
+# Environments and Dependencies
+.env
+.venv/
+env/
+venv/
+ENV/
+uv.lock
+
+# Python Internal
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Project Specific / Temp Files
+copy_script.py
+all_files_content.txt
+.DS_Store
